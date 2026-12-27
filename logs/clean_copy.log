@@ -1,0 +1,20 @@
+{'t': 1, 'p_t': 2, 'least': 6, 'count': 2499999, 'max_gap': 5, 'gap_start': 13, 'gap_end': 18}
+{'t': 2, 'p_t': 3, 'least': 6, 'count': 1252368, 'max_gap': 25, 'gap_start': 9635, 'gap_end': 9660}
+{'t': 3, 'p_t': 5, 'least': 10, 'count': 625867, 'max_gap': 111, 'gap_start': 3447284, 'gap_end': 3447395}
+{'t': 4, 'p_t': 7, 'least': 20, 'count': 313667, 'max_gap': 293, 'gap_start': 4929229, 'gap_end': 4929522}
+{'t': 5, 'p_t': 11, 'least': 48, 'count': 156844, 'max_gap': 514, 'gap_start': 605558, 'gap_end': 606072}
+{'t': 6, 'p_t': 13, 'least': 54, 'count': 78042, 'max_gap': 998, 'gap_start': 4937964, 'gap_end': 4938962}
+{'t': 7, 'p_t': 17, 'least': 338, 'count': 38914, 'max_gap': 2110, 'gap_start': 456204, 'gap_end': 458314}
+{'t': 8, 'p_t': 19, 'least': 816, 'count': 19738, 'max_gap': 3987, 'gap_start': 456204, 'gap_end': 460191}
+{'t': 9, 'p_t': 23, 'least': 816, 'count': 9936, 'max_gap': 6121, 'gap_start': 3107714, 'gap_end': 3113835}
+{'t': 10, 'p_t': 29, 'least': 816, 'count': 5057, 'max_gap': 11917, 'gap_start': 3989449, 'gap_end': 4001366}
+{'t': 11, 'p_t': 31, 'least': 816, 'count': 2689, 'max_gap': 27712, 'gap_start': 4512134, 'gap_end': 4539846}
+{'t': 12, 'p_t': 37, 'least': 816, 'count': 1323, 'max_gap': 47508, 'gap_start': 4509621, 'gap_end': 4557129}
+{'t': 13, 'p_t': 41, 'least': 37514, 'count': 666, 'max_gap': 62048, 'gap_start': 2827083, 'gap_end': 2889131}
+{'t': 14, 'p_t': 43, 'least': 37514, 'count': 360, 'max_gap': 88889, 'gap_start': 3619813, 'gap_end': 3708702}
+{'t': 15, 'p_t': 47, 'least': 37514, 'count': 186, 'max_gap': 242540, 'gap_start': 3532855, 'gap_end': 3775395}
+X=5000000 done
+truncated counts to 200000 [99999, 50399, 25115, 12389, 6324, 3318, 1680, 903, 463, 236, 96, 42, 22, 10, 7]
+A15 elements verified: 186
+negative control detected tampering
+PASS
