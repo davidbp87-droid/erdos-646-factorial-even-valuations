@@ -14,11 +14,14 @@ even)? Berend (1997) proved yes, with bounded gaps (bound depending
 on the primes); Hajdu–Papp studied densities/congruence extensions.
 December 2026 records located: a qed.bot formalization task
 (Aristotle, Feb 2026, proof to formalize: Berend 1997) and
-FormalConjectures marking 646 research-solved. Searches on
-2026-12-26 (OEIS by description incl. b-files/Links of candidates
-found, Zenodo/DataCite, erdosproblemaday, December 2026 claims)
-located no least-n/count/gap table for initial prime segments;
-negative search only, no priority/novelty claim, not untouched.
+FormalConjectures marking 646 research-solved. Correction
+(2026-12-27, after the Erdős Problem a Day review gtpfsr): the
+least-n column below is OEIS A240620, whose b-file (downloaded and
+checked term by term on 2026-12-27) runs to t=46, well beyond
+t=15; the least values are therefore known, not new, and this
+package stands as a confirmation for that column. The original
+2026-12-26 searches missed A240620. No priority/novelty claim,
+not untouched.
 
 ## Result
 
@@ -51,7 +54,7 @@ element (negative control).
 
     ./run.sh
 
-Planned URL: https://github.com/davidbp87-droid/erdos-646-factorial-even-valuations
+Repository: https://github.com/davidbp87-droid/erdos-646-factorial-even-valuations
 
 ## Disclosure
 
